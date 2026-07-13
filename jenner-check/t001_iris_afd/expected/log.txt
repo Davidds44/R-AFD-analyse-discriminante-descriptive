@@ -1,0 +1,158 @@
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA iris
+
+
+NOTE: Read 100 rows from sashelp.iris.
+NOTE: Wrote iris (100 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=sashelp.iris
+
+NOTE: PROC CONTENTS completed: 150 observations, 5 variables
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC UNIVARIATE
+NOTE: PROC CORR data=sashelp.iris
+
+NOTE: ODS plot written: corr_heatmap.spec.json
+NOTE: PROC CORR ODS Graphics generated.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC CORR data=sashelp.iris
+
+NOTE: ODS plot written: corr_heatmap.spec.json
+NOTE: PROC CORR ODS Graphics generated.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_species.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC GCHART data=sashelp.iris
+
+NOTE: ODS plot written: gchart_vbar.spec.json
+NOTE: ODS plot written: gchart_pie_1.spec.json
+NOTE: PROC PRINCOMP data=sashelp.iris
+
+NOTE: Using Python sklearn version 1.9.0
+NOTE: Eigenvalues of the Correlation Matrix:
+NOTE:   Prin1: Eigenvalue=3.046344  Proportion=0.7616  Cumulative=0.7616
+NOTE:   Prin2: Eigenvalue=0.806771  Proportion=0.2017  Cumulative=0.9633
+NOTE:   Prin3: Eigenvalue=0.130168  Proportion=0.0325  Cumulative=0.9958
+NOTE:   Prin4: Eigenvalue=0.016718  Proportion=0.0042  Cumulative=1.0000
+NOTE: Eigenvectors:
+NOTE:   Variable          Prin1      Prin2      Prin3      Prin4
+NOTE:   Sepal length (cm)    0.478085    0.550354   -0.673865   -0.120214
+NOTE:   Sepal width (cm)   -0.370997    0.832842    0.401490    0.086841
+NOTE:   Petal length (cm)    0.566678    0.031962    0.290729    0.770280
+NOTE:   Petal width (cm)    0.559171    0.049634    0.547894   -0.620223
+NOTE: Number of Observations: 100
+NOTE: Analysis based on Correlation Matrix
+NOTE: ODS plot written: princomp_scree.spec.json
+NOTE: ODS plot written: princomp_scores.spec.json
+NOTE: ODS plot written: princomp_pattern.spec.json
+NOTE: PROC PRINCOMP ODS Graphics generated.
+NOTE: PROC PRINCOMP completed.
+NOTE: PROC PRINT data=eltpr
+
+NOTE: PROC PRINT completed: 12 observations printed, 6 variables
+NOTE: PROC PRINT data=comp_tot
+
+NOTE: PROC PRINT completed: 100 observations printed, 9 variables
+NOTE: DATA composantes
+
+
+NOTE: Read 100 rows from comp_tot.
+NOTE: Wrote composantes (100 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=
+
+NOTE: PROC PRINT completed: 100 observations printed, 4 variables
+NOTE: PROC EXPORT data=COMPOSANTES outfile=./comp_iris.txt
+
+NOTE: Exported 100 rows to ./comp_iris.txt.
+NOTE: PROC PRINCOMP data=sashelp.iris
+
+NOTE: Using Python sklearn version 1.9.0
+NOTE: Eigenvalues of the Correlation Matrix:
+NOTE:   Prin1: Eigenvalue=3.046344  Proportion=0.7906  Cumulative=0.7906
+NOTE:   Prin2: Eigenvalue=0.806771  Proportion=0.2094  Cumulative=1.0000
+NOTE: Eigenvectors:
+NOTE:   Variable          Prin1      Prin2
+NOTE:   Sepal length (cm)    0.478085    0.550354
+NOTE:   Sepal width (cm)   -0.370997    0.832842
+NOTE:   Petal length (cm)    0.566678    0.031962
+NOTE:   Petal width (cm)    0.559171    0.049634
+NOTE: Number of Observations: 100
+NOTE: Analysis based on Correlation Matrix
+NOTE: ODS plot written: princomp_scree.spec.json
+NOTE: ODS plot written: princomp_scores.spec.json
+NOTE: ODS plot written: princomp_pattern.spec.json
+NOTE: PROC PRINCOMP ODS Graphics generated.
+NOTE: PROC PRINCOMP completed.
+NOTE: PROC PRINCOMP data=sashelp.iris
+
+NOTE: Using Python sklearn version 1.9.0
+NOTE: Eigenvalues of the Correlation Matrix:
+NOTE:   Prin1: Eigenvalue=3.046344  Proportion=0.7906  Cumulative=0.7906
+NOTE:   Prin2: Eigenvalue=0.806771  Proportion=0.2094  Cumulative=1.0000
+NOTE: Eigenvectors:
+NOTE:   Variable          Prin1      Prin2
+NOTE:   Sepal length (cm)    0.478085    0.550354
+NOTE:   Sepal width (cm)   -0.370997    0.832842
+NOTE:   Petal length (cm)    0.566678    0.031962
+NOTE:   Petal width (cm)    0.559171    0.049634
+NOTE: Number of Observations: 100
+NOTE: Analysis based on Correlation Matrix
+NOTE: ODS plot written: princomp_scree.spec.json
+NOTE: ODS plot written: princomp_scores.spec.json
+NOTE: ODS plot written: princomp_pattern.spec.json
+NOTE: PROC PRINCOMP ODS Graphics generated.
+NOTE: PROC PRINCOMP completed.
+NOTE: PROC CANDISC data=sashelp.iris ncan=None prefix=Can
+
+NOTE: Using Python/scikit-learn for canonical discriminant analysis
+NOTE: Number of Observations: 100
+NOTE: Number of Classes: 2
+NOTE: Class Level Information:
+NOTE:   Setosa: 50
+NOTE:   Versicolor: 50
+NOTE: Canonical Correlations:
+NOTE:   Can1: 0.981538
+NOTE: Eigenvalues of Inv(E)*H:
+NOTE:                          Canonical  Approximate  Squared
+NOTE:               Eigenvalue Correlation  Std Error Correlation
+NOTE:   Can1       26.335087    0.981538            0.963417
+NOTE: Multivariate Statistics and F Approximations:
+NOTE:   Statistic                Value     F Value  Num DF  Den DF  Pr > F
+NOTE:   Wilks' Lambda         0.036583    625.46       4    95.0   0.0000
+NOTE:   Pillai's Trace        0.963417    618.87       4    94.0   0.0000
+NOTE:   Hotelling-Lawley     26.335087    984.59       4   149.5   0.0000
+NOTE:   Roy's Greatest Root  26.335087    625.46       4    95.0   0.0000
+NOTE: Test of H0: The canonical correlations in the current row and all that follow are zero
+NOTE:            Likelihood  Approximate
+NOTE:            Ratio       F Value    Num DF  Den DF  Pr > F
+NOTE:   1         0.036583     625.46       4    95.0    0.0000
+NOTE: Pooled Within Canonical Structure:
+NOTE:   Sepal length (cm):   0.2071
+NOTE:   Sepal width (cm):  -0.1861
+NOTE:   Petal length (cm):   0.7774
+NOTE:   Petal width (cm):   0.6708
+NOTE: ODS plot written: candisc_scores.spec.json
+NOTE: PROC CANDISC: 100 observations, 4 variables
+NOTE: PROC PRINT data=
+
+NOTE: PROC PRINT completed: 100 observations printed, 4 variables
+NOTE: PROC TEMPLATE 1 template(s)
+
+NOTE: STATGRAPH template 'scatter' has been stored.
+NOTE: PROC SGRENDER data=comp2 template=scatter
+
+NOTE: PROC SGRENDER output written to: ./ods_output/scatter.svg
+NOTE: PROC TEMPLATE 1 template(s)
+
+NOTE: STATGRAPH template 'scatter' has been stored.
+NOTE: PROC SGRENDER data=outcan template=scatter
+
+NOTE: PROC SGRENDER output written to: ./ods_output/scatter.svg

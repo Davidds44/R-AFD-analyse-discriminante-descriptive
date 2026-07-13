@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_vins_princomp",
+  "source_file": "vins_data.sas",
+  "source_blob_sha": "c9d2b4e864a5dbbdfb9b9f1e86beedd84e890aef",
+  "source_commit": "ff751c523d4d9868b84802a7d20729ba7186de2a",
+  "notes": "Descriptive statistics (PROC MEANS, including by-group and vardef=N) and principal component analysis (PROC PRINCOMP) on the inline wine-vintage CARDS data (34 harvests, 1924-1957). Runs unmodified; DATA VINS carries its own data via CARDS so no input files are needed."
+}

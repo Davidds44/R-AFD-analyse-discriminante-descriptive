@@ -1,0 +1,51 @@
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA VINS
+
+NOTE: Processing inline DATALINES (34 lines)
+
+NOTE: Read 34 rows from DATALINES.
+NOTE: Wrote VINS (34 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=vins
+
+NOTE: Read 34 rows from vins.
+NOTE: Wrote vins (34 rows, 6 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC PRINCOMP data=vins
+
+NOTE: Using Python sklearn version 1.9.0
+NOTE: Eigenvalues of the Correlation Matrix:
+NOTE:   Prin1: Eigenvalue=2.791467  Proportion=0.6979  Cumulative=0.6979
+NOTE:   Prin2: Eigenvalue=0.714470  Proportion=0.1786  Cumulative=0.8765
+NOTE:   Prin3: Eigenvalue=0.365928  Proportion=0.0915  Cumulative=0.9680
+NOTE:   Prin4: Eigenvalue=0.128136  Proportion=0.0320  Cumulative=1.0000
+NOTE: Eigenvectors:
+NOTE:   Variable          Prin1      Prin2      Prin3      Prin4
+NOTE:   TEMP            0.550458    0.305215    0.207543    0.748843
+NOTE:   SOLEIL          0.513329    0.008468   -0.845563   -0.146439
+NOTE:   CHAL            0.536505    0.317391    0.440741   -0.645889
+NOTE:   PLUIES         -0.381643    0.897795   -0.218394   -0.024860
+NOTE: Number of Observations: 34
+NOTE: Analysis based on Correlation Matrix
+NOTE: ODS plot written: princomp_scree.spec.json
+NOTE: ODS plot written: princomp_scores.spec.json
+NOTE: ODS plot written: princomp_pattern.spec.json
+NOTE: PROC PRINCOMP ODS Graphics generated.
+NOTE: PROC PRINCOMP completed.
+NOTE: PROC PRINT data=eltpr
+
+NOTE: PROC PRINT completed: 12 observations printed, 6 variables
+NOTE: PROC PRINT data=compr
+
+NOTE: PROC PRINT completed: 34 observations printed, 10 variables

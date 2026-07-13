@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_vins_discrim",
+  "source_file": "vins_data.sas",
+  "source_blob_sha": "c9d2b4e864a5dbbdfb9b9f1e86beedd84e890aef",
+  "source_commit": "ff751c523d4d9868b84802a7d20729ba7186de2a",
+  "notes": "Canonical + descriptive discriminant analysis on the inline wine-vintage CARDS data: PROC CANDISC plus three PROC DISCRIM runs (linear pool=yes/pool=test, quadratic pool=no) with crossvalidate, using the explicit var list TEMP SOLEIL PLUIES exactly as in the source. Interior standalone comment statements were dropped; every PROC option and the statistical logic are unchanged. No input files needed."
+}
