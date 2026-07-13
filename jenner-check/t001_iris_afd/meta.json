@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_iris_afd",
+  "source_file": "Exemple iris.sas",
+  "source_blob_sha": "f58e4a6218a3b9ffb866b40d3c6574887fb6eb87",
+  "source_commit": "ff751c523d4d9868b84802a7d20729ba7186de2a",
+  "notes": "Descriptive analysis + PCA (PROC PRINCOMP) + canonical discriminant analysis (PROC CANDISC) on the built-in sashelp.iris dataset. Runs unmodified; only the hardcoded Windows PROC EXPORT OUTFILE path was made relative (./comp_iris.txt) so the export lands in the run sandbox. No input files needed."
+}

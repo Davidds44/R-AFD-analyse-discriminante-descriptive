@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-07-13T03:42:40Z",
+  "_captured_run_id": "r_d8686a2fb6a845ab8893725353f6a6cf",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC SORT data=vins",
+    "NOTE: PROC MEANS",
+    "NOTE: PROC PRINCOMP data=vins"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

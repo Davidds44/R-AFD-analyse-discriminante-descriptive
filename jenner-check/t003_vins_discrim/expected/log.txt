@@ -1,0 +1,151 @@
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA VINS
+
+NOTE: Processing inline DATALINES (34 lines)
+
+NOTE: Read 34 rows from DATALINES.
+NOTE: Wrote VINS (34 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CANDISC data=vins ncan=None prefix=Can
+
+NOTE: Using Python/scikit-learn for canonical discriminant analysis
+NOTE: Number of Observations: 34
+NOTE: Number of Classes: 3
+NOTE: Class Level Information:
+NOTE:   1: 11
+NOTE:   2: 11
+NOTE:   3: 12
+NOTE: Canonical Correlations:
+NOTE:   Can1: 0.873529
+NOTE:   Can2: 0.274465
+NOTE: Eigenvalues of Inv(E)*H:
+NOTE:                          Canonical  Approximate  Squared
+NOTE:               Eigenvalue Correlation  Std Error Correlation
+NOTE:   Can1        3.220346    0.873529            0.763053
+NOTE:   Can2        0.081468    0.274465            0.075331
+NOTE: Multivariate Statistics and F Approximations:
+NOTE:   Statistic                Value     F Value  Num DF  Den DF  Pr > F
+NOTE:   Wilks' Lambda         0.219098     10.99       6    58.0   0.0000
+NOTE:   Pillai's Trace        0.838383      6.98       6    58.0   0.0000
+NOTE:   Hotelling-Lawley      3.301814     26.79       6    48.7   0.0000
+NOTE:   Roy's Greatest Root   3.220346     31.13       3    29.0   0.0000
+NOTE: Test of H0: The canonical correlations in the current row and all that follow are zero
+NOTE:            Likelihood  Approximate
+NOTE:            Ratio       F Value    Num DF  Den DF  Pr > F
+NOTE:   1         0.219098      10.99       6    58.0    0.0000
+NOTE:   2         0.924669       1.26       2    31.0    0.2970
+NOTE: Pooled Within Canonical Structure:
+NOTE:   TEMP:  -0.7329  -0.6773
+NOTE:   SOLEIL:  -0.7068   0.3116
+NOTE:   PLUIES:   0.4001  -0.5952
+NOTE: ODS plot written: candisc_scores.spec.json
+NOTE: PROC CANDISC: 34 observations, 3 variables
+NOTE: PROC DISCRIM data=vins method=Normal pool=Yes
+
+NOTE: Using Python sklearn version 1.9.0 for discriminant analysis
+NOTE: Class Frequencies:
+NOTE:   1: 11
+NOTE:   2: 11
+NOTE:   3: 12
+NOTE: Class Means:
+NOTE:   1: 3306.3636, 1363.6364, 305.0000
+NOTE:   2: 3140.9091, 1262.9091, 339.6364
+NOTE:   3: 3037.3333, 1126.4167, 430.3333
+NOTE: Resubstitution Error Rate: 0.1765
+NOTE: Cross-Validation Error Rate: 0.2353
+NOTE: Confusion Matrix:
+NOTE:      9    2    0
+NOTE:      2    8    1
+NOTE:      0    1   11
+NOTE: Misclassified Observations:
+NOTE:   Obs  True Class      Predicted Class
+NOTE:     3  2               3
+NOTE:    10  2               1
+NOTE:    12  3               2
+NOTE:    27  2               1
+NOTE:    30  1               2
+NOTE:    32  1               2
+NOTE: PROC DISCRIM: 34 observations, 3 variables, method=Normal, pool=Yes
+NOTE: PROC DISCRIM data=vins method=Normal pool=Test
+
+NOTE: Using Python sklearn version 1.9.0 for discriminant analysis
+NOTE: Class Frequencies:
+NOTE:   1: 11
+NOTE:   2: 11
+NOTE:   3: 12
+NOTE: Class Means:
+NOTE:   1: 3306.3636, 1363.6364, 305.0000
+NOTE:   2: 3140.9091, 1262.9091, 339.6364
+NOTE:   3: 3037.3333, 1126.4167, 430.3333
+NOTE: Resubstitution Error Rate: 0.1765
+NOTE: Cross-Validation Error Rate: 0.2941
+NOTE: Confusion Matrix:
+NOTE:      9    2    0
+NOTE:      2    8    1
+NOTE:      0    1   11
+NOTE: Classification Results:
+NOTE:   Obs  True Class      Predicted Class  Correct
+NOTE:     1  2               2                Yes
+NOTE:     2  3               3                Yes
+NOTE:     3  2               3                No
+NOTE:     4  3               3                Yes
+NOTE:     5  1               1                Yes
+NOTE:     6  1               1                Yes
+NOTE:     7  3               3                Yes
+NOTE:     8  3               3                Yes
+NOTE:     9  3               3                Yes
+NOTE:    10  2               2                Yes
+NOTE:    11  1               1                Yes
+NOTE:    12  3               2                No
+NOTE:    13  3               3                Yes
+NOTE:    14  1               1                Yes
+NOTE:    15  2               2                Yes
+NOTE:    16  2               2                Yes
+NOTE:    17  2               2                Yes
+NOTE:    18  3               3                Yes
+NOTE:    19  2               2                Yes
+NOTE:    20  1               1                Yes
+NOTE:    21  2               1                No
+NOTE:    22  1               1                Yes
+NOTE:    23  2               2                Yes
+NOTE:    24  1               1                Yes
+NOTE:    25  2               2                Yes
+NOTE:    26  1               1                Yes
+NOTE:    27  2               1                No
+NOTE:    28  3               3                Yes
+NOTE:    29  1               1                Yes
+NOTE:    30  1               2                No
+NOTE:    31  3               3                Yes
+NOTE:    32  1               2                No
+NOTE:    33  3               3                Yes
+NOTE:    34  3               3                Yes
+NOTE: PROC DISCRIM: 34 observations, 3 variables, method=Normal, pool=Test
+NOTE: PROC DISCRIM data=vins method=Normal pool=No
+
+NOTE: Using Python sklearn version 1.9.0 for discriminant analysis
+NOTE: Class Frequencies:
+NOTE:   1: 11
+NOTE:   2: 11
+NOTE:   3: 12
+NOTE: Class Means:
+NOTE:   1: 3306.3636, 1363.6364, 305.0000
+NOTE:   2: 3140.9091, 1262.9091, 339.6364
+NOTE:   3: 3037.3333, 1126.4167, 430.3333
+NOTE: Resubstitution Error Rate: 0.1765
+NOTE: Cross-Validation Error Rate: 0.2941
+NOTE: Confusion Matrix:
+NOTE:      9    2    0
+NOTE:      2    8    1
+NOTE:      0    1   11
+NOTE: Misclassified Observations:
+NOTE:   Obs  True Class      Predicted Class
+NOTE:     3  2               3
+NOTE:    12  3               2
+NOTE:    21  2               1
+NOTE:    27  2               1
+NOTE:    30  1               2
+NOTE:    32  1               2
+NOTE: PROC DISCRIM: 34 observations, 3 variables, method=Normal, pool=No

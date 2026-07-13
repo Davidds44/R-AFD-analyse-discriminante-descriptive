@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-07-13T03:41:50Z",
+  "_captured_run_id": "r_08831efe1e8244b8a17fc89a5064a7a5",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC CONTENTS data=sashelp.iris",
+    "NOTE: PROC PRINCOMP data=sashelp.iris",
+    "NOTE: PROC CANDISC data=sashelp.iris ncan=None prefix=Can"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
